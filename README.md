@@ -2,6 +2,14 @@
 
 This optional Magento 2 module adds hosted payments from the official PAY. Magento plugin to KramKit Checkout. Magento places the order before sending the shopper through the plugin's own payment redirect. The PAY. plugin manages transaction creation, payment status, return, exchange notifications, and recovery after the handoff. [PAY. Magento setup](https://developer.pay.nl/docs/magento2) · [PAY. gateway redirect](https://developer.pay.nl/docs/standard-payment-flow)
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-paynl:0.1.0-rc.1'
+```
+
 ## Requirements and setup
 
 1. Install `paynl/magento2-plugin:~4.1.2` and KramKit Checkout 0.6.2 or a later 0.6 release. Install `kramkit/module-checkout-paynl` through your Magento release process, or extract the module into `app/code/KramKit/CheckoutPayNL`.
